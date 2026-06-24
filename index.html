@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simsalaclean – Magic Laundry Service | Coming Soon</title>
+  <meta name="description" content="Simsalaclean – Premium laundry service coming soon. Sign up to be the first to know and get an exclusive launch offer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon — inline SVG data URI -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231e3a8a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='rgba(255,255,255,0.35)' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='1.5'/%3E%3Ccircle cx='25' cy='25' r='2.5' fill='rgba(255,255,255,0.4)'/%3E%3Ccircle cx='39' cy='25' r='2.5' fill='rgba(255,255,255,0.4)'/%3E%3Cline x1='22' y1='42' x2='40' y2='24' stroke='%23FFD166' stroke-width='2.5' stroke-linecap='round'/%3E%3Crect x='38' y='19' width='7' height='7' rx='1' fill='%23FFD166' transform='rotate(45 41.5 22.5)'/%3E%3Ccircle cx='17' cy='30' r='2' fill='%23FFD166'/%3E%3Ccircle cx='47' cy='35' r='1.5' fill='%23A8EDEA'/%3E%3Ccircle cx='30' cy='16' r='1.5' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo-link">
+        <svg class="logo-svg" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg" aria-label="Simsalaclean logo">
+          <!-- Wand -->
+          <line x1="10" y1="40" x2="34" y2="16" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <rect x="32" y="10" width="10" height="10" rx="2" fill="#FFD166" transform="rotate(45 37 15)"/>
+          <!-- Sparkles -->
+          <circle cx="46" cy="9" r="2.5" fill="#FFD166" opacity="0.9"/>
+          <circle cx="54" cy="20" r="1.8" fill="#A8EDEA" opacity="0.9"/>
+          <circle cx="40" cy="22" r="1.5" fill="#fff" opacity="0.7"/>
+          <!-- Bubbles -->
+          <circle cx="62" cy="10" r="4" fill="none" stroke="#A8EDEA" stroke-width="1.5" opacity="0.8"/>
+          <circle cx="70" cy="22" r="3" fill="none" stroke="#FFD166" stroke-width="1.5" opacity="0.8"/>
+          <!-- Text -->
+          <text x="80" y="33" font-family="Pacifico, cursive" font-size="22" fill="#fff" letter-spacing="0.5">Simsalaclean</text>
+        </svg>
+      </a>
+      <a href="#lead-form" class="nav-cta">Get Early Access</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <!-- Animated bubbles background -->
+    <div class="bubbles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span>
+    </div>
+
+    <div class="hero-inner">
+
+      <!-- LEFT: brand copy -->
+      <div class="hero-copy">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="56" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="34" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+            <circle cx="48" cy="48" r="4" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="72" cy="48" r="4" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="48" cy="72" r="4" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="72" cy="72" r="4" fill="rgba(255,255,255,0.3)"/>
+            <line x1="44" y1="76" x2="72" y2="46" stroke="#FFD166" stroke-width="3" stroke-linecap="round"/>
+            <rect x="70" y="40" width="8" height="8" rx="1" fill="#FFD166" transform="rotate(45 74 44)"/>
+            <circle cx="38" cy="55" r="2.5" fill="#FFD166"/>
+            <circle cx="82" cy="65" r="2" fill="#A8EDEA"/>
+            <circle cx="55" cy="36" r="2" fill="#fff"/>
+            <circle cx="75" cy="80" r="1.5" fill="#FFD166"/>
+          </svg>
+        </div>
+
+        <div class="badge">✨ Coming Soon</div>
+        <h1 class="hero-title">Laundry,<br /><span class="highlight">like magic.</span></h1>
+        <p class="hero-sub">
+          Simsalaclean is reimagining laundry — pickup, wash, fold &amp; delivery at your door.
+          No hassle, no shrinkage, just <strong>sparkling clean</strong> clothes every time.
+        </p>
+
+        <!-- Countdown -->
+        <div class="countdown" id="countdown" aria-label="Launch countdown">
+          <div class="cd-block">
+            <span class="cd-num" id="cd-days">00</span>
+            <span class="cd-label">Days</span>
+          </div>
+          <div class="cd-sep" aria-hidden="true">:</div>
+          <div class="cd-block">
+            <span class="cd-num" id="cd-hours">00</span>
+            <span class="cd-label">Hours</span>
+          </div>
+          <div class="cd-sep" aria-hidden="true">:</div>
+          <div class="cd-block">
+            <span class="cd-num" id="cd-mins">00</span>
+            <span class="cd-label">Mins</span>
+          </div>
+          <div class="cd-sep" aria-hidden="true">:</div>
+          <div class="cd-block">
+            <span class="cd-num" id="cd-secs">00</span>
+            <span class="cd-label">Secs</span>
+          </div>
+        </div>
+      </div><!-- /hero-copy -->
+
+      <!-- RIGHT: lead capture form -->
+      <div class="lead-form-wrap" id="lead-form">
+        <p class="form-headline">🎁 Be the first — get <strong>20% off</strong> your first order</p>
+        <form class="lead-form" id="signupForm" novalidate>
+          <div class="form-row">
+            <div class="field-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" name="fullname" placeholder="e.g. Budi Santoso" autocomplete="name" required />
+            </div>
+            <div class="field-group">
+              <label for="instagram">Instagram Username</label>
+              <div class="input-prefix-wrap">
+                <span class="input-prefix" aria-hidden="true">@</span>
+                <input type="text" id="instagram" name="instagram" placeholder="your_username" autocomplete="off" required />
+              </div>
+            </div>
+            <div class="field-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="privacyConsent" name="privacyConsent" required />
+                <span class="checkmark" aria-hidden="true"></span>
+                <span class="consent-text">
+                  I have read and agree to the
+                  <button type="button" class="privacy-link" id="openPrivacy" aria-haspopup="dialog">Privacy Policy</button>
+                </span>
+              </label>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-text">Claim My 20% Off</span>
+              <span class="btn-icon" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </form>
+      </div><!-- /lead-form-wrap -->
+
+    </div><!-- /hero-inner -->
+  </header>
+
+  <!-- SERVICES -->
+  <section class="services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <p class="section-eyebrow">What we do</p>
+      <h2 id="services-heading" class="section-title">Laundry stress? <span class="gradient-text">Gone.</span></h2>
+      <p class="section-sub">From everyday clothes to delicate garments — we handle it all with care.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="28" fill="#EFF6FF"/>
+              <path d="M20 44 L20 22 C20 20 22 18 24 18 L40 18 C42 18 44 20 44 22 L44 44 Z" fill="#3B82F6" opacity="0.2" stroke="#3B82F6" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="32" cy="31" r="8" fill="none" stroke="#3B82F6" stroke-width="2"/>
+              <circle cx="26" cy="25" r="2" fill="#3B82F6" opacity="0.6"/>
+              <circle cx="38" cy="25" r="2" fill="#3B82F6" opacity="0.6"/>
+            </svg>
+          </div>
+          <h3>Wash &amp; Fold</h3>
+          <p>Professionally washed, dried and neatly folded — delivered back to you fresh &amp; crisp.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="28" fill="#F0FDF4"/>
+              <rect x="20" y="20" width="24" height="28" rx="3" fill="#22C55E" opacity="0.2" stroke="#22C55E" stroke-width="2"/>
+              <line x1="25" y1="28" x2="39" y2="28" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+              <line x1="25" y1="33" x2="39" y2="33" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+              <line x1="25" y1="38" x2="33" y2="38" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Dry Cleaning</h3>
+          <p>Suits, dresses, and delicates treated with precision by certified dry-cleaning experts.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="28" fill="#FFF7ED"/>
+              <path d="M18 34 Q20 24 32 22 Q44 24 46 34 L44 44 L20 44 Z" fill="#F97316" opacity="0.2" stroke="#F97316" stroke-width="2" stroke-linejoin="round"/>
+              <line x1="26" y1="16" x2="26" y2="22" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+              <line x1="32" y1="14" x2="32" y2="22" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+              <line x1="38" y1="16" x2="38" y2="22" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Ironing &amp; Press</h3>
+          <p>Perfectly pressed shirts, trousers &amp; more — so you always look sharp without the effort.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="28" fill="#FDF4FF"/>
+              <circle cx="32" cy="32" r="14" fill="#A855F7" opacity="0.15" stroke="#A855F7" stroke-width="2"/>
+              <path d="M26 32 L30 36 L38 28" stroke="#A855F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M22 20 Q32 14 42 20" stroke="#A855F7" stroke-width="1.5" fill="none" stroke-dasharray="2,2"/>
+              <path d="M22 44 Q32 50 42 44" stroke="#A855F7" stroke-width="1.5" fill="none" stroke-dasharray="2,2"/>
+            </svg>
+          </div>
+          <h3>Free Pickup &amp; Delivery</h3>
+          <p>Schedule a pickup in 60 seconds. We come to you and bring it back — clean and on time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" aria-labelledby="how-heading">
+    <div class="container">
+      <p class="section-eyebrow">Super simple</p>
+      <h2 id="how-heading" class="section-title">How it <span class="gradient-text">works</span></h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Book online</h3>
+          <p>Schedule a pickup in under a minute — pick your time, we'll be there.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>We collect &amp; clean</h3>
+          <p>Our team picks up your laundry and works their magic back at our facility.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>We deliver back</h3>
+          <p>Fresh, folded &amp; ready — delivered back to your door, good as new.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why" aria-labelledby="why-heading">
+    <div class="container">
+      <p class="section-eyebrow">Why Simsalaclean</p>
+      <h2 id="why-heading" class="section-title">The <span class="gradient-text">magic</span> difference</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <span class="why-emoji" aria-hidden="true">⚡</span>
+          <h3>24h Turnaround</h3>
+          <p>Same-day and next-day options available. Because you can't wait.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-emoji" aria-hidden="true">🌱</span>
+          <h3>Eco-Friendly</h3>
+          <p>We use plant-based, hypoallergenic detergents — kind to clothes and the planet.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-emoji" aria-hidden="true">🔒</span>
+          <h3>Item Guarantee</h3>
+          <p>Every garment is tracked and insured. If something goes wrong, we make it right.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-emoji" aria-hidden="true">📱</span>
+          <h3>Live Tracking</h3>
+          <p>Know exactly where your laundry is at every stage — right from your phone.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-emoji" aria-hidden="true">💳</span>
+          <h3>Transparent Pricing</h3>
+          <p>No hidden fees. Flat rates per kg — you always know what you're paying.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-emoji" aria-hidden="true">⭐</span>
+          <h3>Certified Staff</h3>
+          <p>Our team is background-checked, trained &amp; treats your clothes like their own.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECOND CTA -->
+  <section class="cta-section" aria-labelledby="cta-heading">
+    <div class="container">
+      <h2 id="cta-heading">Ready for laundry that feels like magic?</h2>
+      <p>Join the waitlist now and lock in your exclusive launch discount before we go live.</p>
+      <a href="#lead-form" class="btn-primary">Join the Waitlist →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg" aria-label="Simsalaclean">
+          <line x1="8" y1="32" x2="26" y2="12" stroke="rgba(255,255,255,0.8)" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="25" y="7" width="8" height="8" rx="1.5" fill="#FFD166" transform="rotate(45 29 11)"/>
+          <circle cx="38" cy="7" r="2" fill="#FFD166" opacity="0.9"/>
+          <circle cx="44" cy="15" r="1.5" fill="#A8EDEA" opacity="0.9"/>
+          <text x="52" y="26" font-family="Pacifico, cursive" font-size="18" fill="rgba(255,255,255,0.9)">Simsalaclean</text>
+        </svg>
+        <p>Premium laundry — like magic.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#lead-form">Early Access</a>
+        <a href="mailto:hello@simsalaclean.com">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Simsalaclean. All rights reserved. &nbsp;|&nbsp; <button type="button" class="footer-privacy-btn" id="openPrivacyFooter">Privacy Policy</button></p>
+    </div>
+  </footer>
+
+  <!-- THANK YOU MODAL -->
+  <div class="modal-overlay thankyou-overlay" id="thankYouModal" role="dialog" aria-modal="true" aria-labelledby="thankYouTitle" hidden>
+    <div class="modal thankyou-modal">
+      <div class="thankyou-bg-bubbles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="thankyou-body">
+        <div class="thankyou-icon" aria-hidden="true">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="38" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            <path d="M24 40 L34 50 L56 28" stroke="#FFD166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="thankyou-sparkles" aria-hidden="true">✨</div>
+        <h2 id="thankYouTitle">You're on the list!</h2>
+        <p class="thankyou-lead">Thank you for joining the Simsalaclean waitlist.</p>
+        <p class="thankyou-sub">We'll slide into your Instagram DMs before we go live with your <strong>exclusive 20% launch discount</strong>. Stay tuned — magic is coming! 🧺✨</p>
+        <div class="thankyou-divider" aria-hidden="true"></div>
+        <p class="thankyou-follow">Follow us so we can reach you:</p>
+        <a href="https://instagram.com/simsalaclean" target="_blank" rel="noopener noreferrer" class="btn-ig">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          @simsalaclean
+        </a>
+        <button class="btn-thankyou-close" id="closeThankyou">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRIVACY POLICY MODAL -->
+  <div class="modal-overlay" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="privacyTitle">Privacy Policy</h2>
+        <button class="modal-close" id="closePrivacy" aria-label="Close Privacy Policy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-updated">Last updated: June 2026</p>
+
+        <h3>1. Who We Are</h3>
+        <p>Simsalaclean ("we", "our", "us") is a laundry service business. This Privacy Policy explains how we collect, use, and protect the personal information you provide when joining our waitlist.</p>
+
+        <h3>2. Information We Collect</h3>
+        <p>When you sign up for early access, we collect:</p>
+        <ul>
+          <li><strong>Your name</strong> — so we can address you personally.</li>
+          <li><strong>Your Instagram username</strong> — so we can reach out to you with your launch offer and updates via Instagram Direct Message.</li>
+        </ul>
+        <p>We do not collect payment information, email addresses, or phone numbers through this form.</p>
+
+        <h3>3. How We Use Your Information</h3>
+        <p>We use your information solely to:</p>
+        <ul>
+          <li>Contact you before and at launch with your exclusive discount offer.</li>
+          <li>Send service updates and announcements via Instagram DM.</li>
+        </ul>
+        <p>We will never sell, rent, or share your personal data with third parties for marketing purposes.</p>
+
+        <h3>4. Data Storage</h3>
+        <p>Your information is stored securely. We retain your data only as long as necessary to fulfil the purposes described in this policy, or until you request deletion.</p>
+
+        <h3>5. Your Rights</h3>
+        <p>You have the right to:</p>
+        <ul>
+          <li>Access the personal data we hold about you.</li>
+          <li>Request correction or deletion of your data at any time.</li>
+          <li>Withdraw your consent to be contacted.</li>
+        </ul>
+        <p>To exercise any of these rights, contact us at <a href="mailto:hello@simsalaclean.com">hello@simsalaclean.com</a>.</p>
+
+        <h3>6. Cookies</h3>
+        <p>This landing page does not use tracking cookies or third-party analytics beyond what is strictly necessary for the page to function.</p>
+
+        <h3>7. Changes to This Policy</h3>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date.</p>
+
+        <h3>8. Contact</h3>
+        <p>If you have any questions about this Privacy Policy, reach out to us at <a href="mailto:hello@simsalaclean.com">hello@simsalaclean.com</a> or via Instagram <a href="https://instagram.com/simsalaclean" target="_blank" rel="noopener noreferrer">@simsalaclean</a>.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-modal-close" id="closePrivacyBottom">Got it, close</button>
+      </div>
+    </div>
+  </div>
+
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║  GOOGLE SHEETS SETUP — READ BEFORE GOING LIVE           ║
+    ║                                                          ║
+    ║  1. Open your Google Sheet (create one if needed)        ║
+    ║  2. Go to Extensions → Apps Script                       ║
+    ║  3. Paste the code from google-apps-script.js            ║
+    ║  4. Click Deploy → New deployment → Web App             ║
+    ║     • Execute as: Me                                     ║
+    ║     • Who has access: Anyone                             ║
+    ║  5. Copy the Web App URL                                 ║
+    ║  6. Replace GOOGLE_SCRIPT_URL below in main.js           ║
+    ╚══════════════════════════════════════════════════════════╝
+  -->
+  <script src="main.js"></script>
+</body>
+</html>
